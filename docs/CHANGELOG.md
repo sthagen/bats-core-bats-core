@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog][kac] and this project adheres to
 
 ### Fixed
 
+* update pre-commit hook and replace unmaintained one (#1306)
 * avoid false duplicate errors for dynamic tests with argument prefixes, and
   detect duplicates with non-space `IFS` separators (#1249)
 * fix incorrect stack traces when `load` or `bats_load_library` fails (#1186, #1250)
@@ -28,10 +29,15 @@ The format is based on [Keep a Changelog][kac] and this project adheres to
 * normalize BATS_LIB_PATH from PowerShell on Windows (#1258)
 * pretty formatter colored the summary green when tests timed out or did not run (#538, #1263)
 * make LICENSE.md machine-parsable (#1262)
+* preserve semaphore wrapper exit status (#1271)
+* protect Bats-owned execution variables (#1269)
+* fix missing newlines in `$BATS_TMPDIR`-error handling checks at startup (#1194)
 
 ### Changed
 
 * use native Rush in tests on macOS runners, bump Rush version to 0.10.0 (#1260)
+* parallel: claim semaphore slots with noclobber(#1279)
+* update Docker image with the latest `bats-assert` version 2.2.4 (#1302)
 
 ### Changed
 
